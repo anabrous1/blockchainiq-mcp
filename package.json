@@ -1,0 +1,49 @@
+{
+  "author": "Anatha (anabrous1.ai)",
+  "bin": {
+    "blockchainiq-mcp": "dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "description": "Custody-free MCP server for BlockchainIQ's x402 data API: signed price oracle, market brief, calendar, macro, network activity and the full catalogue. Pays nothing itself — your own x402 client pays.",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "homepage": "https://github.com/anabrous1/blockchainiq-mcp#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "blockchainiq",
+    "crypto",
+    "oracle",
+    "base"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "mcpName": "io.github.anabrous1/blockchainiq-mcp",
+  "name": "blockchainiq-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anabrous1/blockchainiq-mcp"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/tools.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
